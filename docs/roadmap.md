@@ -48,7 +48,7 @@ Create these as GitHub Issues, one Milestone per theme.
 ## Milestone: City finances (市の財政) ✅
 - [x] Settlements FY1930–, revenue and spending by heading FY2009–, city taxes, debt by account and purpose
 - [x] Cross-table checks (歳入・歳出 vs 決算の推移, 市税 vs tax table)
-- [ ] 決算カード (総務省) for ratios: 財政力指数, 経常収支比率, 実質公債費比率, and comparison with other designated cities
+- [x] Fiscal-health ratios vs the other designated cities and Miyagi's municipalities (総務省 主要財政指標, FY2005–) — own page
 - [ ] Special and enterprise accounts in detail (subway, water, sewers)
 
 ## Milestone: Later

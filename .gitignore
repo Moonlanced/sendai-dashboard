@@ -8,3 +8,4 @@ data/raw/boundaries/
 # re-downloaded by scripts/economy_download.py
 data/raw/economy/
 data/raw/finance/
+data/raw/fiscal_health/

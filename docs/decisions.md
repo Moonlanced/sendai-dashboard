@@ -34,3 +34,6 @@
 | 30 | 2026-11-30 | Show the city's own budget headings (款), not the national 目的別 classification | That's what the yearbook prints; converting would need the 決算カード. The page says so | Map 款 to 民生費 etc. by hand |
 | 31 | 2026-11-30 | Explain the FY2017–18 and FY2020 jumps with the city's own documents, cited | Without it a reader would read the teacher-salary transfer as a spending decision | Leave the jumps unexplained |
 | 32 | 2026-11-30 | Log the debt reconciliation gap (FY2020–) as a source issue, fail only beyond 1% | Small gaps are in the source itself; a large one would mean misread columns | Fail on any gap |
+| 33 | 2026-11-30 | Use 総務省's 主要財政指標一覧 for the ratios, not the city's own reports | Same definitions for every city and year, so Sendai can be ranked against the other designated cities | Each city's 健全化判断比率 report |
+| 34 | 2026-11-30 | Rank '–' (no net future burden) as 0 | It means liabilities are fully covered; dropping those cities would flatter the others | Exclude them from the ranking |
+| 35 | 2026-11-30 | Read each 総務省 page in its declared charset (Shift_JIS) | Decoding as UTF-8 garbled the link text, so nothing matched | Hard-code the file URLs |

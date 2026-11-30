@@ -17,6 +17,7 @@ Collecting the statistics the City of Sendai publishes file by file, checking th
 | 🏘️ 地価 / Land prices | どこの地価が上がり、どこが止まっているか / Where are land prices rising, and where have they stalled? | 地価公示 306地点（1983–2026）、区の境界（国土数値情報） |
 | 💼 経済・雇用 / Economy and jobs | 仙台は何で稼ぎ、仕事はどこにあるか / What does Sendai earn from, and where is the work? | 求人倍率（2007年度–）、市内総生産、経済センサス、卸売・製造業の長期推移（統計書14版） |
 | 🏛️ 市の財政 / City finances | お金はどこから来て、どこへ行くか / Where does the money come from and where does it go? | 決算の推移（1930年度–）、歳入・歳出、市税、市債（統計書15版） |
+| ⚖️ 財政の健全性 / Fiscal health | 仙台は他の政令市と比べてどうか / How does Sendai compare with the other designated cities? | 総務省「主要財政指標」2005–2024年度、政令市20市・県内35市町村 |
 | 🧳 観光 / Tourism | コロナ前からどこまで回復し、インバウンドの構成はどう変わったか / How far has tourism recovered, and how has the mix of foreign visitors changed? | 観光統計 15冊（2007–）、長期推移（1982–） |
 
 ## 課題 / Problem
@@ -52,6 +53,9 @@ The city publishes each month or year as a separate file, each covering only rec
 **市の財政 / City finances** ([全文 / full](docs/insights_finance.md))
 - 健康福祉費は歳出の28%（2009年度）→40%（2024年度）。市税は歳入の37% / Health and welfare rose from 28% to 40% of spending; city tax is 37% of revenue.
 - 市債残高は2015年度末の1.39兆円がピークで1.26兆円に。一般会計の残高の32%は臨時財政対策債 / Debt peaked at ¥1.39 trillion (FY2015), now ¥1.26 trillion; 32% of general-account debt is 臨時財政対策債.
+
+**財政の健全性 / Fiscal health** ([全文 / full](docs/insights_fiscal_health.md))
+- 将来負担比率は169.8%（2008年度）→44.6%（2024年度）で政令市平均以下。一方、経常収支比率は98.8%と高い / The future burden ratio fell from 169.8% to 44.6%, below the designated-city average, but the current balance ratio is high at 98.8%.
 
 **観光 / Tourism** ([全文 / full](docs/insights.md))
 - 2025年は入込数・宿泊者数とも **1982年以降の最高値**。外国人宿泊者数は2019年比 **229%** / 2025 is the highest year since 1982; foreign guests are at 229% of 2019.
@@ -105,6 +109,10 @@ python scripts/economy_extract.py
 python scripts/yearbook_download.py finance
 python scripts/finance_extract.py
 
+# 財政の健全性 / fiscal health (総務省)
+python scripts/fiscal_health_download.py
+python scripts/fiscal_health_extract.py
+
 # 防災 / disaster (CSVs downloaded by hand from hinanmap.gsi.go.jp after agreeing to GSI's terms; needs the boundaries above)
 python scripts/disaster_extract.py
 
@@ -121,6 +129,7 @@ streamlit run app/dashboard.py
 - 国土交通省「空港管理状況調書」 https://www.mlit.go.jp/koku/15_bf_000185.html
 - 出典：国土地理院「指定緊急避難場所・指定避難所データ」 https://www.gsi.go.jp/bousaichiri/hinanbasho.html （最新の状況は仙台市に確認のこと / check the City of Sendai for the current situation）
 - 仙台市統計書「事業所」「工業」「商業」「市民経済計算」「労働」「財政」（平成23年版〜令和7年版）
+- 総務省「地方公共団体の主要財政指標一覧」 https://www.soumu.go.jp/iken/shihyo_ichiran.html
 - 出典：国土交通省「国土数値情報（地価公示データ・行政区域データ）」（CC BY 4.0） https://nlftp.mlit.go.jp/ksj/
 
 いずれも作成者が加工して作成。将来推計は仙台市によるもの。 / All processed by the author; projections are the city's.

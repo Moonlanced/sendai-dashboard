@@ -265,3 +265,21 @@ Newest year only: account, group (普通債 / 災害復旧債 / その他, gener
 
 ## revisions.csv / checks.csv
 As for the other themes. One source issue: general-account debt doesn't reconcile from FY2020 (see the page's caveats).
+
+---
+
+# Fiscal health (`data/processed/fiscal_health/`, from `scripts/fiscal_health_extract.py`)
+
+Source: 総務省「地方公共団体の主要財政指標一覧」, FY2005–2024 (`scripts/fiscal_health_download.py`; FY2003–04 are PDF only).
+
+## indicators.csv
+| Field | Meaning |
+|---|---|
+| fiscal_year | FY2005– |
+| group | designated (the 20 designated cities), miyagi (all municipalities in Miyagi, Sendai included), average (総務省's 政令指定都市 and 全国市町村 averages) |
+| pref, city | As printed (ヶ written as ケ) |
+| indicator | 財政力指数, 経常収支比率, 実質公債費比率, 将来負担比率 (FY2007–), ラスパイレス指数, 起債制限比率 (FY2005–06) |
+| value | As printed; empty with no_burden=True where the file prints '–' (no net future burden) |
+
+## checks.csv
+Per year: designated-city list as expected; printed 財政力指数 average = average of the cities (±0.01); Sendai's values identical in both files.

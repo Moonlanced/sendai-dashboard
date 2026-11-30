@@ -41,6 +41,10 @@ jobs:
         run: python scripts/yearbook_download.py finance
       - name: Finance extract and checks (fails on any mismatch)
         run: python scripts/finance_extract.py
+      - name: Fiscal-health files (総務省)
+        run: python scripts/fiscal_health_download.py
+      - name: Fiscal-health extract and checks
+        run: python scripts/fiscal_health_extract.py
       - name: Land prices and ward boundaries (国土数値情報)
         run: python scripts/landprice_download.py
       - name: Land-price extract and checks (fails on any mismatch)
