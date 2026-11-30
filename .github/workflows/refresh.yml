@@ -33,6 +33,14 @@ jobs:
         run: python scripts/mobility_download.py
       - name: Mobility extract and checks (fails if a table can't be read)
         run: python scripts/mobility_extract.py
+      - name: Economy files (yearbook chapters)
+        run: python scripts/yearbook_download.py economy
+      - name: Economy extract and checks (fails on any mismatch)
+        run: python scripts/economy_extract.py
+      - name: Finance files (yearbook chapter)
+        run: python scripts/yearbook_download.py finance
+      - name: Finance extract and checks (fails on any mismatch)
+        run: python scripts/finance_extract.py
       - name: Land prices and ward boundaries (国土数値情報)
         run: python scripts/landprice_download.py
       - name: Land-price extract and checks (fails on any mismatch)

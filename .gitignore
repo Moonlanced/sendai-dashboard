@@ -5,3 +5,6 @@ __pycache__/
 # re-downloaded by scripts/landprice_download.py (~120 MB)
 data/raw/landprice/
 data/raw/boundaries/
+# re-downloaded by scripts/economy_download.py
+data/raw/economy/
+data/raw/finance/

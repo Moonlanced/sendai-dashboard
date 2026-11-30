@@ -38,7 +38,19 @@ Create these as GitHub Issues, one Milestone per theme.
 - [ ] 都道府県地価調査 (July survey, L02) for twice-yearly points
 - [ ] Link to subway station ridership (Tōzai line opening, 2015)
 
+## Milestone: Economy and jobs (経済・雇用) ✅
+- [x] Hello Work Sendai job placements FY2007– and monthly, from 14 yearbook editions
+- [x] City GDP by industry (newest edition), employees by industry and ward (2012, 2016, 2021 censuses)
+- [x] Long-run wholesale/retail (1974–) and manufacturing (1982–)
+- [ ] Wages (宮城県 毎月勤労統計) and the labour-force survey tables (就業構造基本調査)
+- [ ] 2023 edition: fetch with the fixed downloader (also fills FY2022 monthly jobs figures); apply the same fix to mobility_download.py
+
+## Milestone: City finances (市の財政) ✅
+- [x] Settlements FY1930–, revenue and spending by heading FY2009–, city taxes, debt by account and purpose
+- [x] Cross-table checks (歳入・歳出 vs 決算の推移, 市税 vs tax table)
+- [ ] 決算カード (総務省) for ratios: 財政力指数, 経常収支比率, 実質公債費比率, and comparison with other designated cities
+- [ ] Special and enterprise accounts in detail (subway, water, sewers)
+
 ## Milestone: Later
-- [ ] Jobs and industry (有効求人倍率, 経済センサス)
 - [ ] Monthly seasonality for tourism (観光庁 宿泊旅行統計調査)
 - [ ] Unit tests for both parsers using the downloaded files as fixtures

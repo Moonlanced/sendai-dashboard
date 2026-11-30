@@ -3,7 +3,7 @@
 **仙台市が年ごと・月ごとにバラバラに公開している統計を集め、相互に検証し、意思決定に使える形で可視化する。**
 Collecting the statistics the City of Sendai publishes file by file, checking them against each other, and turning them into a dashboard a decision-maker can use.
 
-**▶ Live dashboard:** https://sendai-tourism-dashboard.streamlit.app/
+**▶ Live dashboard:** (ここにStreamlitのURL / your Streamlit URL here)
 
 ![Population page](docs/screenshot_population_ja.png)
 
@@ -15,6 +15,8 @@ Collecting the statistics the City of Sendai publishes file by file, checking th
 | 🚇 交通 / Mobility | コロナ後、市民の移動と空の玄関口はどこまで戻ったか / How far have travel in the city and through the airport come back since COVID? | 市営バス・地下鉄（2006年度–）、JR各駅・地下鉄駅別（2007年度–）、仙台空港（2007–） |
 | 🛟 防災 / Disaster preparedness | 災害の種類ごとに、どこへ避難できるか。津波に対応した場所はどこにあるか / Where can people go for each kind of disaster, and where are the tsunami sites? | 指定避難所231・指定緊急避難場所314（国土地理院） |
 | 🏘️ 地価 / Land prices | どこの地価が上がり、どこが止まっているか / Where are land prices rising, and where have they stalled? | 地価公示 306地点（1983–2026）、区の境界（国土数値情報） |
+| 💼 経済・雇用 / Economy and jobs | 仙台は何で稼ぎ、仕事はどこにあるか / What does Sendai earn from, and where is the work? | 求人倍率（2007年度–）、市内総生産、経済センサス、卸売・製造業の長期推移（統計書14版） |
+| 🏛️ 市の財政 / City finances | お金はどこから来て、どこへ行くか / Where does the money come from and where does it go? | 決算の推移（1930年度–）、歳入・歳出、市税、市債（統計書15版） |
 | 🧳 観光 / Tourism | コロナ前からどこまで回復し、インバウンドの構成はどう変わったか / How far has tourism recovered, and how has the mix of foreign visitors changed? | 観光統計 15冊（2007–）、長期推移（1982–） |
 
 ## 課題 / Problem
@@ -43,6 +45,14 @@ The city publishes each month or year as a separate file, each covering only rec
 - 2012年を底に14年連続上昇。住宅地は1991年ピークの13%下まで戻り、商業地はピークの約34% / Rising for 14 years since 2012: residential is 13% below its 1991 peak, commercial at about 34% of its peak.
 - 人口が減った泉区・宮城野区でも住宅地は5年で34〜36%上昇。下落は泉区の3地点のみ / Residential land rose 34–36% in five years even in the wards losing population; only three points (all in Izumi) fell in 2026.
 
+**経済・雇用 / Economy and jobs** ([全文 / full](docs/insights_economy.md))
+- 市内総生産の最大は卸売・小売（20.9%）、製造業は4.4%。建設業は2016年度から実質−45% / Wholesale and retail is 20.9% of city GDP, manufacturing 4.4%; construction is down 45% in real terms since FY2016.
+- 従業者の43%が青葉区。医療・福祉は2012年から+36%。卸売販売額は1991年のピークから−32% / 43% of jobs are in Aoba; health and welfare employment is up 36% since 2012; wholesale sales are 32% below their 1991 peak.
+
+**市の財政 / City finances** ([全文 / full](docs/insights_finance.md))
+- 健康福祉費は歳出の28%（2009年度）→40%（2024年度）。市税は歳入の37% / Health and welfare rose from 28% to 40% of spending; city tax is 37% of revenue.
+- 市債残高は2015年度末の1.39兆円がピークで1.26兆円に。一般会計の残高の32%は臨時財政対策債 / Debt peaked at ¥1.39 trillion (FY2015), now ¥1.26 trillion; 32% of general-account debt is 臨時財政対策債.
+
 **観光 / Tourism** ([全文 / full](docs/insights.md))
 - 2025年は入込数・宿泊者数とも **1982年以降の最高値**。外国人宿泊者数は2019年比 **229%** / 2025 is the highest year since 1982; foreign guests are at 229% of 2019.
 - 作並を含む宮城地区の宿泊者はコロナ前から長期減少（2007年30.4万→2025年15.2万）/ Stays in the Sakunami area have been falling since long before COVID.
@@ -59,7 +69,9 @@ The city publishes each month or year as a separate file, each covering only rec
 - 人口：335か月すべてで区の合計＝市、総数＝男＋女。月別出生・死亡の年合計が市の年次表と完全一致 / Population: every month checked; yearly births and deaths match the city's own table exactly.
 - 交通：372件の検証で説明のつかない不一致0件。15冊の統計書の重複年を照合し、改訂1件を記録 / Mobility: 372 checks, none unexplained; overlapping years compared across 15 yearbook editions, one revision logged.
 - 地価：2016年版・2006年版で公表された価格と2026年版の過去価格5,306件が完全一致、全地点が区の境界・住所と一致 / Land prices: 5,306 prices published in 2016 and 2006 match the 2026 file exactly; every point matches its ward boundary and address.
-- 原資料の誤記を **10件** 検出・記録（観光5件、人口4件、交通1件）/ **10 errors** found in the source and logged (tourism 5, population 4, mobility 1).
+- 経済：求人倍率と件数が全行で一致、市内総生産・センサスの合計がすべて一致 / Economy: job ratios match counts in every row; GDP and census totals all add up.
+- 財政：1930年度以降の全年度で会計の合計が一致、歳入・歳出・市税を表どうしで照合 / Finance: account totals match for every year since 1930; revenue, spending and city tax cross-checked between tables.
+- 原資料の誤記・不整合を **12件** 検出・記録（観光5件、人口4件、交通1件、経済1件、財政1件）/ **12 errors** found in the source and logged (tourism 5, population 4, mobility 1, economy 1, finance 1).
 
 詳細 / Details: [data dictionary](docs/data-dictionary.md) · [decisions](docs/decisions.md) · [roadmap](docs/roadmap.md) · [requirements](docs/requirements.md)
 
@@ -85,6 +97,14 @@ python scripts/mobility_extract.py
 python scripts/landprice_download.py
 python scripts/landprice_extract.py
 
+# 経済・雇用 / economy and jobs (統計書15版の5章 / 5 chapters of 15 yearbook editions)
+python scripts/yearbook_download.py economy
+python scripts/economy_extract.py
+
+# 市の財政 / city finances
+python scripts/yearbook_download.py finance
+python scripts/finance_extract.py
+
 # 防災 / disaster (CSVs downloaded by hand from hinanmap.gsi.go.jp after agreeing to GSI's terms; needs the boundaries above)
 python scripts/disaster_extract.py
 
@@ -100,6 +120,7 @@ streamlit run app/dashboard.py
 - 仙台市交通局「乗車人員一覧」 https://www.kotsu.city.sendai.jp/subway/joushajinin/
 - 国土交通省「空港管理状況調書」 https://www.mlit.go.jp/koku/15_bf_000185.html
 - 出典：国土地理院「指定緊急避難場所・指定避難所データ」 https://www.gsi.go.jp/bousaichiri/hinanbasho.html （最新の状況は仙台市に確認のこと / check the City of Sendai for the current situation）
+- 仙台市統計書「事業所」「工業」「商業」「市民経済計算」「労働」「財政」（平成23年版〜令和7年版）
 - 出典：国土交通省「国土数値情報（地価公示データ・行政区域データ）」（CC BY 4.0） https://nlftp.mlit.go.jp/ksj/
 
 いずれも作成者が加工して作成。将来推計は仙台市によるもの。 / All processed by the author; projections are the city's.

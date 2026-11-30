@@ -1,0 +1,9 @@
+source,check,passed,detail
+settlements,"total = general + special account (revenue and spending), every year, every edition",True,FY1930–FY2024
+revenue / spending,款 add up to 総額 for every settled year in every edition,True,FY2009–FY2024
+taxes,"taxes add up to 普通税 / 目的税 and those to 総額 (assessed and collected), every edition",True,FY2009–FY2024
+debt,accounts add up to the city; purposes add up to each account,True,FY2006–FY2024
+debt,year end = start + borrowed − repaid (±3 thousand yen rounding),False,"FY2020: off by 26,428 thousand yen in the source; FY2021: off by 4,668 thousand yen in the source; FY2022: off by 59,970 thousand yen in the source; FY2023: off by 65,857 thousand yen in the source; FY2024: off by 15,614 thousand yen in the source; in FY2024 the gap sits in 一般会計 普通債 健康福祉; borrowed and repaid can't explain the change, so something else moved the balance (the table doesn't say what)"
+cross-table,歳入・歳出 総額 = general account in 決算の推移 (±1 thousand yen); 市税 revenue = 市税 collected,True,16 fiscal years
+debt,each year's starting debt = the previous year's end,explained,"3 years differ by 1 thousand yen (rounding): FY2011, FY2012, FY2013"
+editions,values printed in several editions agree,explained,"debt: 1 revised, revenue: 1 revised"

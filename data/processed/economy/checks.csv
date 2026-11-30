@@ -1,0 +1,35 @@
+source,check,passed,detail
+平成23年版/事業所/h23tokeisho_17.xls#167-1,12 months add up to FY2010,True,all counts
+平成24年版/事業所/h24_tokeisho_17.xls#166-1,12 months add up to FY2011,True,all counts
+平成25年版/労働/h25_17.xlsx#166-1,12 months add up to FY2012,True,all counts
+平成26年版/事業所/h26-17.xlsx#164-1,12 months add up to FY2013,True,all counts
+平成27年版/事業所/h27-17.xlsx#165-1,12 months add up to FY2014,True,all counts
+平成28年版/労働/163.xlsx#163-1,12 months add up to FY2015,True,all counts
+平成29年版/労働/17-1.xlsx#17-1_1,12 months add up to FY2016,True,all counts
+平成30年版/労働/17-1.xlsx#17-1_1,12 months add up to FY2017,True,all counts
+令和元年版/労働/17-1.xlsx#17-1_1,12 months add up to FY2018,True,all counts
+令和2年版/労働/17-1.xlsx#17-1_1,12 months add up to FY2019,True,all counts
+令和3年版/労働/17-1.xlsx#17-1_1,12 months add up to FY2020,True,all counts
+令和4年版/労働/r4_16.xlsx#16-1_1,12 months add up to FY2021,True,all counts
+令和6年版/労働/r6_16.xls#16-1_1,12 months add up to FY2023,True,all counts
+令和7年版/労働/r7_16.xls#16-1_1,12 months add up to FY2024,True,all counts
+jobs,"printed ratios match the counts (C/A, D/B, E/A, F/C) in every row",True,"18 fiscal years, 168 months from 14 editions"
+令和7年版/市民経済計算/r7_11.xls#11-1_1,"activities 1–16 add up to 小計; 小計 + import taxes − deduction = 市内総生産 (±2, rounding)",True,FY2016–FY2022
+令和7年版/市民経済計算/r7_11.xls#11-1_1,sub-items add up to their activity (±2),True,all
+令和7年版/市民経済計算/r7_11.xls#11-1_1,printed 対前年度増加率 matches the amounts (±0.15),True,0 mismatch(es)
+平成23年版/事業所/h23tokeisho_11.xls#102-2,"older edition in the pre-2008SNA layout (産業 / 政府サービス生産者): not comparable, not used",explained,
+平成24年版/事業所/h24_tokeisho_11.xls#101-2,"older edition in the pre-2008SNA layout (産業 / 政府サービス生産者): not comparable, not used",explained,
+平成25年版/市民経済計算/h25_11.xlsx#101-2,"older edition in the pre-2008SNA layout (産業 / 政府サービス生産者): not comparable, not used",explained,
+平成26年版/事業所/h26-11.xlsx#98-2,"older edition in the pre-2008SNA layout (産業 / 政府サービス生産者): not comparable, not used",explained,
+平成27年版/事業所/h27-11.xlsx#98-2,"older edition in the pre-2008SNA layout (産業 / 政府サービス生産者): not comparable, not used",explained,
+平成28年版/市民経済計算/98-2.xlsx#98-2,"older edition in the pre-2008SNA layout (産業 / 政府サービス生産者): not comparable, not used",explained,
+平成29年版/市民経済計算/11-1_2.xlsx#11-1_2,"older edition in the pre-2008SNA layout (産業 / 政府サービス生産者): not comparable, not used",explained,
+gdp,older editions' 市内総生産 for the same years,explained,"16 revised values; largest FY2017 5,163,846 (令和3年版) → 5,361,503 (3.8%). The city revises past years with every release and re-based the accounts; only the newest edition is used, so the series is on one basis"
+census 2012 (平成26年版),wards add up to the city; industries add up to 全産業 (establishments and employees),True,18 industries
+census 2016 (令和4年版),wards add up to the city; industries add up to 全産業 (establishments and employees),True,18 industries
+census 2021 (令和7年版),wards add up to the city; industries add up to 全産業 (establishments and employees),True,18 industries
+census,the same census printed in several editions is identical,True,all editions agree
+令和7年版/工業/r7_5.xls#5-1,"former municipalities (旧仙台市・旧泉市・旧宮城町・旧秋保町) add up to the total (4+ employees), 1982–1987",True,"6 years; establishments and workers exact, shipments within 0.0004% (rounding to 万円); series 1982–2023"
+令和7年版/商業/r7_6.xls#6-1,wholesale + retail = total for establishments and employees,False,"24 survey years; off by one in the source: 1991 establishments: 6632 + 10260 = 16892, total printed 16893; 1991 employees: 79789 + 58643 = 138432, total printed 138433"
+令和7年版/商業/r7_6.xls#6-1,wholesale + retail = total for sales (±3 million yen: the table notes rounding),True,rounding differences in 4 years
+editions,every yearly edition present,explained,missing: 2023 — rerun scripts/economy_download.py

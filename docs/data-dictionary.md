@@ -202,3 +202,66 @@ The five ward polygons from N03, simplified (0.0003°, about 30 m) for the maps.
 
 ## checks.csv
 As for the other themes. Currently 7 passed, 1 explained (the index rebuilt from the 2016 file's points differs by at most 1.2%: the 2026 file only holds surviving points), 0 source errors.
+
+---
+
+# Economy and jobs (`data/processed/economy/`, from `scripts/economy_extract.py`)
+
+Source: 仙台市統計書, chapters 事業所, 工業, 商業, 市民経済計算 and 労働 (newest 15 editions, downloaded by `scripts/economy_download.py`). Tables are found by title. Each value comes from the newest edition that prints it.
+
+## jobs_fy.csv / jobs_monthly.csv
+| Field | Meaning |
+|---|---|
+| fiscal_year / month | FY2007–; months for each edition's latest fiscal year |
+| active_applicants, active_openings | 月間有効求職者数 / 月間有効求人数 (fiscal year: sum of the 12 months) |
+| new_applicants, new_openings | 新規求職申込件数 / 新規求人数 |
+| placements, filled | 就職件数 / 充足数 |
+| ratio_active, ratio_new | 有効求人倍率 (C/A) and 新規求人倍率 (D/B) |
+| online_included | True from FY2021: applicants who registered online are counted |
+
+Hello Work Sendai covers Sendai, Natori, Iwanuma, Watari and Yamamoto. General placements, new graduates excluded, part-time included. Checks: every printed ratio matches the counts; 12 months add up to the fiscal year.
+
+## gdp_fy.csv
+| Field | Meaning |
+|---|---|
+| fiscal_year | FY2016–2022 (newest edition only) |
+| code, item_jp, level | Item number as printed (1.–20.; sub-items like 3.(5)), name, 1 = activity / total, 2 = sub-item |
+| nominal_mn_yen, real_mn_yen | 経済活動別市内総生産, million yen; real is chain-linked (doesn't add up) |
+
+Checks: activities 1–16 = 小計; 小計 + 輸入品に課される税 − 控除 = 市内総生産; sub-items add up; printed growth rates match. Older editions' totals are compared in revisions.csv (they differ by up to 3.8%) and not used.
+
+## census.csv
+Private establishments and employees by industry (大分類 A–R, plus A-R = 全産業) and area (仙台市 and the five wards), 経済センサス-活動調査 2012, 2016 and 2021. Public sector (S) excluded. Checks: wards = city; industries = 全産業; the same census is identical in every edition.
+
+## manufacturing.csv
+工業の推移, establishments with 4 or more employees, 1982–: establishments, workers, wages, materials, shipments and value added (万円). `shipments_method_break` marks 2007; `excludes_sole_proprietors` is True from 2020.
+
+## commerce.csv
+商業の推移, 1958–2021 (survey years): establishments, employees and annual sales (百万円) for total, wholesale and retail. Wholesale/retail breakdowns for the whole city start in 1966 (some years total only). 2016 and 2021 come from the economic census.
+
+## revisions.csv / checks.csv
+As for the other themes.
+
+---
+
+# City finances (`data/processed/finance/`, from `scripts/finance_extract.py`)
+
+Source: 仙台市統計書, 財政 chapter, newest 15 editions (`python scripts/yearbook_download.py finance`). Settled amounts (決算額), nominal.
+
+## settlements.csv
+fiscal_year (1930–), revenue_total / revenue_general / revenue_special, spending_total / spending_general / spending_special, in **yen**. From the newest edition's 歳入歳出決算の推移. FY1987 includes the merged municipalities (泉市, 秋保町, 宮城町) for part of the year.
+
+## revenue.csv / spending.csv
+fiscal_year (2009–), item_jp (款, including 総額), settled_k_yen (thousand yen), source_edition. General account only.
+
+## taxes.csv
+fiscal_year, group (普通税 / 目的税 for level 2), tax_jp, level (0 = 総額, 1 = group, 2 = tax), assessed_k_yen (調定額), collected_k_yen (収入済額).
+
+## debt.csv
+fiscal_year, account (total, 一般会計, 特別会計, 企業会計), end / borrowed / repaid / start (thousand yen). The city total runs from FY2006; the account split from FY2010 (each edition gives it for its latest year).
+
+## debt_purpose.csv
+Newest year only: account, group (普通債 / 災害復旧債 / その他, general account), purpose, end / borrowed / repaid / start.
+
+## revisions.csv / checks.csv
+As for the other themes. One source issue: general-account debt doesn't reconcile from FY2020 (see the page's caveats).
