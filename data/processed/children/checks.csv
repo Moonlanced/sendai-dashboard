@@ -1,0 +1,12 @@
+source,check,passed,detail
+kindergarten,"totals = boys + girls (where printed) every year, every edition",True,2007–2025
+kodomoen,"totals = boys + girls (where printed) every year, every edition",True,2015–2025
+nursery,"totals = boys + girls (where printed) every year, every edition",True,2006–2025
+elementary,"totals = boys + girls (where printed) every year, every edition",True,2007–2025
+junior_high,"totals = boys + girls (where printed) every year, every edition",True,2007–2025
+high_school,"totals = boys + girls (where printed) every year, every edition",True,2007–2025
+university,"totals = boys + girls (where printed) every year, every edition",True,2007–2025
+hs_graduates,"totals = boys + girls (where printed) every year, every edition",True,2010–2025
+平成29年版/教育・文化/16-10.xlsx#16-10,"years [(2015, 2016)] have identical rows: rows shifted or copied in this edition",False,this edition's table is not used; the other editions cover the same years
+nursery,"municipal + private = total (facilities, places, children), latest year of each edition",True,
+hs_graduates,wards add up to the city; university-bound ÷ graduates = printed 大学等進学率 (±0.05),True,6 years with a printed rate

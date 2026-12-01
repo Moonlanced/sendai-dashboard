@@ -18,6 +18,7 @@ Collecting the statistics the City of Sendai publishes file by file, checking th
 | 💼 経済・雇用 / Economy and jobs | 仙台は何で稼ぎ、仕事はどこにあるか / What does Sendai earn from, and where is the work? | 求人倍率（2007年度–）、市内総生産、経済センサス、卸売・製造業の長期推移（統計書14版） |
 | 🏛️ 市の財政 / City finances | お金はどこから来て、どこへ行くか / Where does the money come from and where does it go? | 決算の推移（1930年度–）、歳入・歳出、市税、市債（統計書15版） |
 | ⚖️ 財政の健全性 / Fiscal health | 仙台は他の政令市と比べてどうか / How does Sendai compare with the other designated cities? | 総務省「主要財政指標」2005–2024年度、政令市20市・県内35市町村 |
+| 🎒 子ども・教育 / Children and education | 少子化に仙台はどう対応しているか / How is Sendai adapting to fewer births? | 出生数、保育所・こども園・幼稚園、学校、大学（統計書15版） |
 | 🧳 観光 / Tourism | コロナ前からどこまで回復し、インバウンドの構成はどう変わったか / How far has tourism recovered, and how has the mix of foreign visitors changed? | 観光統計 15冊（2007–）、長期推移（1982–） |
 
 ## 課題 / Problem
@@ -57,6 +58,9 @@ The city publishes each month or year as a separate file, each covering only rec
 **財政の健全性 / Fiscal health** ([全文 / full](docs/insights_fiscal_health.md))
 - 将来負担比率は169.8%（2008年度）→44.6%（2024年度）で政令市平均以下。一方、経常収支比率は98.8%と高い / The future burden ratio fell from 169.8% to 44.6%, below the designated-city average, but the current balance ratio is high at 98.8%.
 
+**子ども・教育 / Children and education** ([全文 / full](docs/insights_children.md))
+- 出生数は2013年から−35%、幼稚園児は2007年から−48%。大学生は50,234人で2007年以降最多 / Births −35% since 2013, kindergarten enrolment −48% since 2007; 50,234 university students, the most since 2007.
+
 **観光 / Tourism** ([全文 / full](docs/insights.md))
 - 2025年は入込数・宿泊者数とも **1982年以降の最高値**。外国人宿泊者数は2019年比 **229%** / 2025 is the highest year since 1982; foreign guests are at 229% of 2019.
 - 作並を含む宮城地区の宿泊者はコロナ前から長期減少（2007年30.4万→2025年15.2万）/ Stays in the Sakunami area have been falling since long before COVID.
@@ -75,7 +79,7 @@ The city publishes each month or year as a separate file, each covering only rec
 - 地価：2016年版・2006年版で公表された価格と2026年版の過去価格5,306件が完全一致、全地点が区の境界・住所と一致 / Land prices: 5,306 prices published in 2016 and 2006 match the 2026 file exactly; every point matches its ward boundary and address.
 - 経済：求人倍率と件数が全行で一致、市内総生産・センサスの合計がすべて一致 / Economy: job ratios match counts in every row; GDP and census totals all add up.
 - 財政：1930年度以降の全年度で会計の合計が一致、歳入・歳出・市税を表どうしで照合 / Finance: account totals match for every year since 1930; revenue, spending and city tax cross-checked between tables.
-- 原資料の誤記・不整合を **12件** 検出・記録（観光5件、人口4件、交通1件、経済1件、財政1件）/ **12 errors** found in the source and logged (tourism 5, population 4, mobility 1, economy 1, finance 1).
+- 原資料の誤記・不整合を **13件** 検出・記録（観光5件、人口4件、交通1件、経済1件、財政1件、教育1件）/ **13 errors** found in the source and logged (tourism 5, population 4, mobility 1, economy 1, finance 1, education 1).
 
 詳細 / Details: [data dictionary](docs/data-dictionary.md) · [decisions](docs/decisions.md) · [roadmap](docs/roadmap.md) · [requirements](docs/requirements.md)
 
@@ -113,6 +117,10 @@ python scripts/finance_extract.py
 python scripts/fiscal_health_download.py
 python scripts/fiscal_health_extract.py
 
+# 子ども・教育 / children and education
+python scripts/yearbook_download.py children
+python scripts/children_extract.py
+
 # 防災 / disaster (CSVs downloaded by hand from hinanmap.gsi.go.jp after agreeing to GSI's terms; needs the boundaries above)
 python scripts/disaster_extract.py
 
@@ -128,7 +136,7 @@ streamlit run app/dashboard.py
 - 仙台市交通局「乗車人員一覧」 https://www.kotsu.city.sendai.jp/subway/joushajinin/
 - 国土交通省「空港管理状況調書」 https://www.mlit.go.jp/koku/15_bf_000185.html
 - 出典：国土地理院「指定緊急避難場所・指定避難所データ」 https://www.gsi.go.jp/bousaichiri/hinanbasho.html （最新の状況は仙台市に確認のこと / check the City of Sendai for the current situation）
-- 仙台市統計書「事業所」「工業」「商業」「市民経済計算」「労働」「財政」（平成23年版〜令和7年版）
+- 仙台市統計書「事業所」「工業」「商業」「市民経済計算」「労働」「財政」「社会福祉」「教育・文化」（平成23年版〜令和7年版）
 - 総務省「地方公共団体の主要財政指標一覧」 https://www.soumu.go.jp/iken/shihyo_ichiran.html
 - 出典：国土交通省「国土数値情報（地価公示データ・行政区域データ）」（CC BY 4.0） https://nlftp.mlit.go.jp/ksj/
 

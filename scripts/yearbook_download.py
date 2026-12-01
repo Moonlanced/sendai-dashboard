@@ -4,6 +4,8 @@
       事業所, 工業, 商業, 市民経済計算, 労働
   python scripts/yearbook_download.py finance   → data/raw/finance/<edition>/<chapter>/
       財政 (settlements, revenue and expenditure, city bonds, city taxes)
+  python scripts/yearbook_download.py children  → data/raw/children/<edition>/<chapter>/
+      社会福祉 (nurseries, child allowances, care, public assistance), 教育・文化 (schools, pupils, libraries)
 
 Two page layouts exist:
   2022 editions on: the edition page links one Excel file per chapter (documents/r7_19.xls, 19.xls, ...)
@@ -44,6 +46,7 @@ EDITIONS = 15
 THEMES = {
     "economy": {"事業所": ["事業所"], "工業": ["工業"], "商業": ["商業"], "市民経済計算": ["経済計算"], "労働": ["労働"]},
     "finance": {"財政": ["財政"]},
+    "children": {"社会福祉": ["社会福祉"], "教育・文化": ["教育"]},
 }
 
 

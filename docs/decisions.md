@@ -37,3 +37,5 @@
 | 33 | 2026-11-30 | Use 総務省's 主要財政指標一覧 for the ratios, not the city's own reports | Same definitions for every city and year, so Sendai can be ranked against the other designated cities | Each city's 健全化判断比率 report |
 | 34 | 2026-11-30 | Rank '–' (no net future burden) as 0 | It means liabilities are fully covered; dropping those cities would flatter the others | Exclude them from the ranking |
 | 35 | 2026-11-30 | Read each 総務省 page in its declared charset (Shift_JIS) | Decoding as UTF-8 garbled the link text, so nothing matched | Hard-code the file URLs |
+| 36 | 2026-12-01 | Drop an edition's table when two different years have identical rows | That's a copy or shift error (2017 edition, universities); newest-wins would otherwise carry wrong values into years no later edition covers | Newest edition wins regardless; majority vote across editions |
+| 37 | 2026-12-01 | Show nurseries, certified centres and kindergartens together, and say what's missing | Nurseries are being replaced by certified centres; showing nurseries alone would look like a collapse in childcare | Nurseries only |

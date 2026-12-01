@@ -51,6 +51,11 @@ Create these as GitHub Issues, one Milestone per theme.
 - [x] Fiscal-health ratios vs the other designated cities and Miyagi's municipalities (総務省 主要財政指標, FY2005–) — own page
 - [ ] Special and enterprise accounts in detail (subway, water, sewers)
 
+## Milestone: Children and education (子ども・教育) ✅
+- [x] Births, nurseries, certified centres, kindergartens; pupils by school type; universities; university-going rate
+- [ ] Waiting lists (待機児童) from the city's yearly announcements
+- [ ] Elderly care (介護保険, same 社会福祉 chapter)
+
 ## Milestone: Later
 - [ ] Monthly seasonality for tourism (観光庁 宿泊旅行統計調査)
 - [ ] Unit tests for both parsers using the downloaded files as fixtures

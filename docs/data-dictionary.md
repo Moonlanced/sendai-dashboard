@@ -283,3 +283,21 @@ Source: 総務省「地方公共団体の主要財政指標一覧」, FY2005–2
 
 ## checks.csv
 Per year: designated-city list as expected; printed 財政力指数 average = average of the cities (±0.01); Sendai's values identical in both files.
+
+---
+
+# Children and education (`data/processed/children/`, from `scripts/children_extract.py`)
+
+Source: 仙台市統計書, chapters 社会福祉 and 教育・文化, newest 15 editions (`python scripts/yearbook_download.py children`).
+
+## preschool.csv
+kind (nursery 保育所 on 1 April; kindergarten 幼稚園 and kodomoen 幼保連携型認定こども園 on 1 May), year, facilities, children; nurseries also places and under3; kindergartens and centres also boys, girls.
+
+## schools.csv
+kind (elementary, junior_high, high_school, university), year (1 May), schools, pupils (students), boys, girls; elementary/junior high also classes; university also graduate (大学院).
+
+## progression.csv
+year (March graduates), graduates, men, women, to_university (大学等進学者), university_rate (calculated), rate_printed (where the yearbook prints it, 2020–).
+
+## revisions.csv / checks.csv
+As for the other themes. Currently no revisions; one source error (2017 edition, university table).

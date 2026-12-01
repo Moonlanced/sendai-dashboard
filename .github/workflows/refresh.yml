@@ -41,6 +41,10 @@ jobs:
         run: python scripts/yearbook_download.py finance
       - name: Finance extract and checks (fails on any mismatch)
         run: python scripts/finance_extract.py
+      - name: Children and education files (yearbook chapters)
+        run: python scripts/yearbook_download.py children
+      - name: Children and education extract and checks
+        run: python scripts/children_extract.py
       - name: Fiscal-health files (総務省)
         run: python scripts/fiscal_health_download.py
       - name: Fiscal-health extract and checks
