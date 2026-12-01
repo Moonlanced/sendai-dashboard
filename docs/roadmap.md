@@ -54,7 +54,8 @@ Create these as GitHub Issues, one Milestone per theme.
 ## Milestone: Children and education (子ども・教育) ✅
 - [x] Births, nurseries, certified centres, kindergartens; pupils by school type; universities; university-going rate
 - [ ] Waiting lists (待機児童) from the city's yearly announcements
-- [ ] Elderly care (介護保険, same 社会福祉 chapter)
+- [x] Elderly care and public assistance — own page (高齢化と福祉)
+- [ ] Disability certificates and national health insurance (same chapter)
 
 ## Milestone: Later
 - [ ] Monthly seasonality for tourism (観光庁 宿泊旅行統計調査)

@@ -19,6 +19,7 @@ Collecting the statistics the City of Sendai publishes file by file, checking th
 | 🏛️ 市の財政 / City finances | お金はどこから来て、どこへ行くか / Where does the money come from and where does it go? | 決算の推移（1930年度–）、歳入・歳出、市税、市債（統計書15版） |
 | ⚖️ 財政の健全性 / Fiscal health | 仙台は他の政令市と比べてどうか / How does Sendai compare with the other designated cities? | 総務省「主要財政指標」2005–2024年度、政令市20市・県内35市町村 |
 | 🎒 子ども・教育 / Children and education | 少子化に仙台はどう対応しているか / How is Sendai adapting to fewer births? | 出生数、保育所・こども園・幼稚園、学校、大学（統計書15版） |
+| 🤝 高齢化と福祉 / Ageing and welfare | 介護と生活保護はどう変わったか / How have long-term care and public assistance changed? | 要介護認定者・介護保険給付（2008年度–）、生活保護（2006年度–）、高齢者人口の推計 |
 | 🧳 観光 / Tourism | コロナ前からどこまで回復し、インバウンドの構成はどう変わったか / How far has tourism recovered, and how has the mix of foreign visitors changed? | 観光統計 15冊（2007–）、長期推移（1982–） |
 
 ## 課題 / Problem
@@ -60,6 +61,9 @@ The city publishes each month or year as a separate file, each covering only rec
 
 **子ども・教育 / Children and education** ([全文 / full](docs/insights_children.md))
 - 出生数は2013年から−35%、幼稚園児は2007年から−48%。大学生は50,234人で2007年以降最多 / Births −35% since 2013, kindergarten enrolment −48% since 2007; 50,234 university students, the most since 2007.
+
+**高齢化と福祉 / Ageing and welfare** ([全文 / full](docs/insights_welfare.md))
+- 要介護認定者は2008年度から+73%、介護保険の給付は+91%。生活保護世帯は2006年度から倍増し、46%が高齢者世帯 / Care certification +73% and benefits +91% since FY2008; households on assistance doubled since FY2006, 46% of them elderly.
 
 **観光 / Tourism** ([全文 / full](docs/insights.md))
 - 2025年は入込数・宿泊者数とも **1982年以降の最高値**。外国人宿泊者数は2019年比 **229%** / 2025 is the highest year since 1982; foreign guests are at 229% of 2019.
@@ -120,6 +124,7 @@ python scripts/fiscal_health_extract.py
 # 子ども・教育 / children and education
 python scripts/yearbook_download.py children
 python scripts/children_extract.py
+python scripts/welfare_extract.py   # same download (社会福祉)
 
 # 防災 / disaster (CSVs downloaded by hand from hinanmap.gsi.go.jp after agreeing to GSI's terms; needs the boundaries above)
 python scripts/disaster_extract.py

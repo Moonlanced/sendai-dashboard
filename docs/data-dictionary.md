@@ -301,3 +301,21 @@ year (March graduates), graduates, men, women, to_university (大学等進学者
 
 ## revisions.csv / checks.csv
 As for the other themes. Currently no revisions; one source error (2017 edition, university table).
+
+---
+
+# Ageing and welfare (`data/processed/welfare/`, from `scripts/welfare_extract.py`)
+
+Source: 仙台市統計書, 社会福祉 chapter (same download as children and education).
+
+## care_certified.csv
+fiscal_year (end of year), area_jp (仙台市; wards for each edition's latest year), 総数 and 要支援1–2 / 要介護1–5. Includes the few people aged 40–64 (第2号被保険者).
+
+## care_benefits.csv
+fiscal_year, group (total, 居宅介護サービス, 地域密着型サービス, 施設サービス), service (empty = group total), benefits_k_yen (thousand yen; insurance payments, user co-payments excluded).
+
+## assistance.csv
+fiscal_year (average of monthly counts), area_jp, households and by type (高齢者世帯, 母子世帯, 傷病・障害者世帯, その他の世帯), persons, rate_per_1000.
+
+## revisions.csv / checks.csv
+As for the other themes.

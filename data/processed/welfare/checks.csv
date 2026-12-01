@@ -1,0 +1,5 @@
+source,check,passed,detail
+care_certified,care levels add up to 総数; wards add up to the city,True,FY2008–FY2024
+care_benefits,services add up to their group; groups add up to 総数,True,FY2008–FY2024
+assistance,household types add up to the total (±3); wards add up to the city (±2): all are rounded fiscal-year averages,explained,FY2006–FY2024; rounding gaps in 27 rows: 平成24年版 太白区: -1; 平成24年版 泉区: +1; 平成25年版 泉区: -1; 平成26年版 太白区: +1; 平成26年版 泉区: -1; 平成27年版 若林区: -1; 平成27年版 泉区: +1; 平成28年版 宮城野区: +1; 平成28年版 若林区: +1; 平成28年版 太白区: -1; 平成29年版 宮城野区: -1; 平成29年版 太白区: +1; 令和2年版 令和元年度平均: +1; 令和2年版 青葉区: +1; 令和3年版 令和元年度平均: +1; 令和3年版 宮城野区: -1; 令和3年版 泉区: +1; 令和4年版 令和元年度平均: +1; 令和4年版 宮城野区: -1; 令和4年版 若林区: +2; 令和4年版 太白区: +1; 令和4年版 泉区: +2; 令和5年版 令和元年度平均: +1; 令和5年版 宮城野区: +1; 令和5年版 太白区: +1; 令和5年版 泉区: +1; 令和6年版 令和元年度平均: +1
+editions,values printed in several editions agree,explained,8 revised values; newest edition used
